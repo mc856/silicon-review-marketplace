@@ -1,0 +1,26 @@
+# Local video-processing outputs
+data/peepshow-*/
+data/screenshots/
+
+# Generated frames and media artifacts
+**/frame_*.jpg
+**/frame_*.png
+**/audio.m4a
+**/audio.wav
+**/audio.mp3
+
+# Generated reports and manifests
+**/report.html
+**/manifest.json
+**/*.ndjson
+
+# Generated transcripts/subtitles from local runs
+**/*_transcript.txt
+**/*_transcript.srt
+**/*.vtt
+**/*.lrc
+**/*.csv
+
+# Temporary local test outputs
+tmp/
+temp/

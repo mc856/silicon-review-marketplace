@@ -1,0 +1,42 @@
+{
+  "name": "video-analyzer",
+  "version": "2.0.0",
+  "description": "Analyze videos into meeting notes, training summaries, product walkthroughs, or custom reports.",
+  "author": {
+    "name": "BoyuanGao",
+    "url": "https://github.com/gaoboy"
+  },
+  "homepage": "https://github.com/gaoboy/silicon-review-marketplace",
+  "repository": "https://github.com/gaoboy/silicon-review-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "analysis",
+    "meeting",
+    "training",
+    "product",
+    "notes",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Video Analyzer",
+    "shortDescription": "Turn videos into structured notes and HTML reports.",
+    "longDescription": "Extract decisions, action items, learning points, product flows, or custom insights from a video using peepshow, whisper.cpp, and image understanding.",
+    "developerName": "BoyuanGao",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/gaoboy/silicon-review-marketplace",
+    "privacyPolicyURL": "https://github.com/gaoboy/silicon-review-marketplace/blob/main/README.md",
+    "termsOfServiceURL": "https://github.com/gaoboy/silicon-review-marketplace/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Analyze this meeting video and extract action items.",
+      "Summarize this training video into study notes.",
+      "Review this product demo and map the user flow."
+    ],
+    "brandColor": "#3B82F6"
+  }
+}

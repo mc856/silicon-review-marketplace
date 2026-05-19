@@ -1,0 +1,20 @@
+{
+  "name": "silicon-review-marketplace",
+  "interface": {
+    "displayName": "Silicon Review Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "video-analyzer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/video-analyzer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
